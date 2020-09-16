@@ -1,6 +1,6 @@
 ## EXAMPLE: Refs, Reactive Objects, and Watches
 
-The following example illustrates how to use the **reactivator** library package, and its JavaScript API. The resulting output is also provided below the source code sample:
+The following example illustrates how to use the **reactivator** library package, and its JavaScript API. The resulting [output is also provided below](https://github.com/appurist/reactivator/wiki/Example-use-of-ref(),-reactive()-and-watch()#output) the source code sample:
 ```
 import { ref, reactive, isRef, isReactive, watch, unwatch, dumpValue } from 'reactivator';
 
