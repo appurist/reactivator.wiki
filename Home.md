@@ -9,4 +9,8 @@ This is an early work-in-progress, not intended for any serious purpose at this 
 
 ## JAVASCRIPT API
 
-Several functions are available in the Reactivator API for JavaScript. See the API page for more.
+Several functions are available in the Reactivator API for JavaScript. See [the API page](https://github.com/appurist/reactivator/wiki/API) for more.
+
+## Example use of Refs, Reactive Objects, and Watches
+
+See also [the example page](https://github.com/appurist/reactivator/wiki/Example-use-of-ref(),-reactive()-and-watch()) for a source code example, as well as the resulting [output](https://github.com/appurist/reactivator/wiki/Example-use-of-ref(),-reactive()-and-watch()#output).
