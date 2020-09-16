@@ -1,5 +1,5 @@
 # Reactivator Wiki
-### reactivator: a framework-independent package to transform data elements into reactive ones.
+#### reactivator: a framework-independent package to transform data elements into reactive ones.
 
 ## INSPIRATION
 This project has been an attempt at learning how reactivity in Vue works behind the scenes, by implementing major features of it from scratch, and therefore is both inspired by [Vue.js](https://vuejs.org/), and in many ways, is modeled after Vue. It incorporates a _small_ portion of the Composition API features in Vue 3, although is a much simpler implementation with fewer features and less maturity. However, in spite of this, the lighter design and implementation may be appropriate for some hobby projects.
