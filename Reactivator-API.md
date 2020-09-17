@@ -2,18 +2,16 @@ This library package includes a small number of methods that provide reactivity 
 
 ## Primary API Methods
 
-`ref(data)    ` - This method wraps a simple scalar data element (such as a number or string) with an object that provides reactivity to that element.
+[`ref(data)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-ref()) - wraps a simple scalar data element (such as a number or string) with an object that provides reactivity to that element.
 
-`reactive(obj)` - This method replaces an object (with several members) with a Proxy object that provides reactivity to changes to that element.
+[`reactive(obj)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-reactive()) - replaces (returns) an object (with several members) with a Proxy object that provides reactivity to changes to that element.
 
-`isRef(thing) `      - This method returns true if the parameter was previously returned from a call to `ref()` above.
+[`isRef(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-isRef()) - returns true if the parameter was previously returned from a call to `ref()` above.
 
-`isReactive(thing)` - This method returns true if the parameter was previously returned from a call to `reactive()` above.
+[`isReactive(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-isReactive()) - returns true if the parameter was previously returned from a call to `reactive()` above.
 
-`watch(data, func)  `- This method watches `data` (which was returned from either `ref` or `reactive` above) for any changes and invokes the handler (`func`) supplied.
+[`watch(data, func)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-watch()) - watches `data` (which was returned from either `ref` or `reactive` above) for any changes and invokes the handler (`func`) supplied.
 
-`unwatch(data, func)`- This method removes a previous watch on `data` where the handler supplied (`func`) matches the original `watch`.
+[`unwatch(data, func)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-unwatch()) - removes a previous watch on `data` where the handler supplied (`func`) matches the original `watch`.
 
-`dumpValue(thing)   `- A convenience function that accepts a variable of any kind and returns a _simple_ text string representation for reporting.
-
-
+[`dumpValue(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-dumpValue())- a convenience function that accepts a variable of any kind and returns a _simple_ text string representation for reporting.
