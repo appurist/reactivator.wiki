@@ -12,8 +12,8 @@ This method wraps a simple scalar data element (such as a number or string, some
 let count = ref(42)
 
 console.log("Starting count is", count.value)
-watch( (old,new) => {
-  console.log(`count has changed from ${old} to ${new}`)
+watch( (old, val) => {
+  console.log(`count has changed from ${old} to ${val}`)
 })
 count.value++;
 ```
