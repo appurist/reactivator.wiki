@@ -35,7 +35,7 @@ state.newArray.push('three');
 state.sub1 = { sub1a: 'value1a', sub1b: 'value1b' };
 state.sub1.sub1b = 'new1b';
 
-unwatch(state, onChangeTest3); // now uninstall the watch
+unwatch(state, onStateChange); // now uninstall the watch
 state.field1 = 101;
 
 ```
@@ -50,5 +50,4 @@ state.newArray.2 has changed from undefined to 'three'
 state.newArray.length has changed from 3 to 3
 state.sub1 has changed from undefined to [object Object]
 state.sub1.sub1b has changed from 'value1b' to 'new1b'
-state.field1 has changed from 100 to 101
 ```
