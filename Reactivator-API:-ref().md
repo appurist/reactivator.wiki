@@ -9,16 +9,20 @@ This method wraps a simple scalar data element (such as a number or string, some
 
 ### Example usage:
 ```javascript
+import { ref, watch } from 'reactivator'
+
 let count = ref(42)
 
 console.log("Starting count is", count.value)
-watch( (old, val) => {
+watch(count, (old, val) => {
   console.log(`count has changed from ${old} to ${val}`)
 })
+count.value++;
 count.value++;
 ```
 ### Resulting output:
 ```bash
 Starting count is 42
 count has changed from 42 to 43
+count has changed from 43 to 44
 ```
