@@ -5,7 +5,7 @@ This project is a _very small_ library package that provides simple reactivity t
 
 ### JAVASCRIPT API
 
-Several functions are available in the Reactivator API for JavaScript. See [the API page](https://github.com/appurist/reactivator/wiki/API) for more.
+Several functions are available in the Reactivator API for JavaScript. See [the API page](https://github.com/appurist/reactivator/wiki/https://github.com/appurist/reactivator/wiki/Reactivator-API) for more.
 
 ### Example use of Refs, Reactive Objects, and Watches
 
