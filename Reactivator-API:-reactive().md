@@ -13,7 +13,7 @@ import { reactive, watch, unwatch, dumpValue } from 'reactivator'
 
 let state = reactive({field1: 42, field2: 'hello'})
 
-function onStateChange(name, prop, old, val, obj) {
+function onStateChange(old, val, prop, name, obj) {
   let context = name ? 'state'+name : 'state'
   console.log(`${context}.${[prop]} has changed from ${dumpValue(old)} to ${dumpValue(val)}`)
 }
@@ -37,10 +37,8 @@ state.sub1.sub1b = 'new1b';
 
 unwatch(state, onStateChange); // now uninstall the watch
 state.field1 = 101;
-
 ```
 ### Resulting output:
-```bash
 state.field1 has changed from 99 to 100
 state.field3 has changed from undefined to 'completely new'
 state.field2 has changed from 'hello' to 'Goodbye'
