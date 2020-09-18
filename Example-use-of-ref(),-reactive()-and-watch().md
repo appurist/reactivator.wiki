@@ -1,8 +1,10 @@
 ## EXAMPLE: Refs, Reactive Objects, and Watches
 
-The following example illustrates how to use the **reactivator** library package, and its JavaScript API. The resulting [output is also provided below](https://github.com/appurist/reactivator/wiki/Example-use-of-ref(),-reactive()-and-watch()#output) the source code sample:
+The following example illustrates how to use the **reactivator** library package, and its JavaScript API. The resulting [output is also provided below](https://github.com/appurist/reactivator/wiki/Example-use-of-ref%28%29%2C-reactive%28%29-and-watch%28%29/_edit#output) the source code sample:
 ```
 import { ref, reactive, isRef, isReactive, watch, unwatch, dumpValue } from 'reactivator';
+
+// This is a richer "kitchen sink" example of the functions available from the reactivator package.
 
 let state = {
   test1: ref(5),
@@ -30,7 +32,7 @@ let saved = watch(state.test2, (old, val) => {
 // This is an ugly function provided to show how powerful the parameters are in the watch callback.
 // Note dumpValue returns the text representation of strings as strings, arrays as arrays, etc.
 // See the output below for the end result of this function. 
-function onChangeTest3 (name, prop, old, val, obj) {
+function onChangeTest3 (old, val, prop, name, obj) {
   let label = name ? `test3${name}` : 'test3';
   if (Array.isArray(obj) && prop === 'length')
     console.log(`watch: ${label}.${prop} changed to ${dumpValue(val)}`);
@@ -45,7 +47,7 @@ function onChangeTest3 (name, prop, old, val, obj) {
     console.log(`watch: ${label}.${prop} assigned a new array ${dumpValue(val)}`);
   else
   if (typeof val === 'object')
-    console.log(`watch: ${label}.${prop} assigned a new object.`);
+    console.log(`watch: ${label}.${prop} assigned a new object: ${dumpValue(val, true)}`);
   else
     console.log(`watch: ${label}.${prop} assigned value ${dumpValue(val)}`);
 }
@@ -63,7 +65,7 @@ state.test2.value += ' world';
 // We should only see the change notification above for "Hello world", not "Goodbye!"
 unwatch(state.test2, saved);
 
-state.test2.value = 'Goodbye!';
+state.test2.value = 'Goodbye!'; // no watches, this one is missed
 
 //////////////////////////////////////////////////////////////////////////////
 // Now repeat with an object
@@ -87,7 +89,7 @@ state.test3.sub1.sub1b = 'new1b';
 
 unwatch(state.test3, onChangeTest3); // now uninstall the watch
 
-state.test3.field1 = 101;
+state.test3.field1 = 101;   // this change will be missed
 ```
 
 ## OUTPUT
@@ -105,8 +107,8 @@ watch: test3.field3 assigned value 'completely new'
 watch: test3.field2 changed from 'hello' to 'Goodbye'
 watch: test3.emptyArray assigned a new array [ ]
 watch: test3.newArray assigned a new array ['one','two']
-watch: test3.newArray[2] changed from undefined to 'three': ['one','two','three']
-watch: test3.newArray.length changed to 3
-watch: test3.sub1 assigned a new object.
+watch: test3.newArray.2 assigned value 'three'
+watch: test3.newArray.length changed from 3 to 3
+watch: test3.sub1 assigned a new object: {"sub1a":"value1a","sub1b":"value1b"}
 watch: test3.sub1.sub1b changed from 'value1b' to 'new1b'
 ```
