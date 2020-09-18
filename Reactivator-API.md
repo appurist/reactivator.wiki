@@ -14,4 +14,4 @@ This library package includes a small number of methods that provide reactivity 
 
 [`unwatch(data, func)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-unwatch()) - removes a previous watch on `data` where the handler supplied (`func`) matches the original `watch`.
 
-[`dumpValue(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-dumpValue())- a convenience function that accepts a variable of any kind and returns a _simple_ text string representation for reporting.
+[`dumpValue(thing, objToJSON)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-dumpValue())- a convenience function that accepts a variable of any kind and returns a _simple_ text string representation for reporting. If the optional `objToJSON` parameter is provided and is truthy, an objects encountered will be returned as a JSON string rather than "[object Object]".
