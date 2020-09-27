@@ -29,7 +29,7 @@ console.log('testRef: should be 100 and 101:', testRef.value, computedAdd.value)
 testRef.value += 10;
 console.log('testRef: should be 110 and 111:', testRef.value, computedAdd.value);
 ```
-### Resulting output:
+### Example 1 Output:
 ```bash
 testRef: should start with 42 and 43: 42 43
 testRef: should be 100 and 101: 100 101
@@ -52,7 +52,7 @@ console.log('lambda: should be 100 and 99:', lambdaValue, computedSubtract.value
 lambdaValue += 10;
 console.log('lambda: should be 110 and 109:', lambdaValue, computedSubtract.value);
 ```
-### Resulting output:
+### Example 2 Output:
 ```bash
 lambda: should start with 12 and 11: 12 11
 lambda: should be 42 and 41: 100 99
@@ -77,7 +77,7 @@ testObj.numField = 999;
 testObj.textField = 'Goodbye';
 console.log(`testObj: should be 'Goodbye #999':`, computedCombine.value);
 ```
-### Resulting output:
+### Example 3 Output:
 ```bash
 testObj: should start with 'Hello #100': Hello #100
 testObj: should be 'Hello #101': Hello #101
