@@ -6,7 +6,7 @@ This library package includes a small number of methods that provide reactivity 
 
 [`reactive(obj)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-reactive()) - replaces (returns) an object (with several members) with a Proxy object that provides reactivity to changes to that element.
 
-[`computed(data)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-computed()) - returns a reactive reference (via `.value`) that accepts an arbitrary function to provided the evaluation.
+[`computed(data, func)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-computed()) - returns a reactive reference (via `.value`) that accepts an arbitrary function to provided the evaluation.
 
 [`isRef(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-isRef()) - returns true if the parameter was previously returned from a call to `ref()` above.
 
