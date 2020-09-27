@@ -5,7 +5,7 @@
 
 **Returns:** reference to reactive data object
 
-This method is similar to [ref()](https://github.com/appurist/reactivator/wiki/Reactivator-API:-ref()) in that it wraps a something with an object that provides reactivity to that thing, but differs in that a function is wrapped rather than a data element of some kind. Instead of providing reactive read-write access to a data element, reactive read-only access is provided to _an expression_, returned from the specified function.
+This method is similar to [ref()](https://github.com/appurist/reactivator/wiki/Reactivator-API:-ref()) in that it wraps a something with an object that provides reactivity to that thing, but differs in that a _function_ is wrapped rather than a _data element_ of some kind. Instead of providing reactive read-write access to a data element, reactive read-only access is provided to _an expression_, returned from the specified function.
 
 **IMPORTANT**: As the name would imply, the returned value is a _reference to_ the data, not the data itself. All reactive references to the function return value must be performed though the `.value` member of the reference returned.
 
