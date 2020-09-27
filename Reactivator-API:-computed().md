@@ -1,7 +1,7 @@
 ## computed()
-**Parameters:** `(func)`   _when using a lambda function and a context is not required_
+**Parameters:** `(data, func)`  _for most uses_
 
-**Parameters:** `(data, func)`  _for all other uses_
+**Parameters:** `(func)`   _when using a lambda function and a context is not required, as in Example 2 below_
 
 **Returns:** reference to reactive data object
 
