@@ -26,7 +26,7 @@ None of the parameters are needed if the desire is only to be informed that `obj
 
 ### Simple example usage:
 ```javascript
-import { ref, isRef, isReactive } from 'reactivator'
+import { ref, watch, unwatch } from 'reactivator'
 
 let count = ref(42)
 
@@ -53,7 +53,7 @@ count has changed from 44 to 45
 
 This example provides more accurate reporting of the changes, through the use of a more complex `onStateChange` watch handler function. Also, when it detects the change is an object, it passes a `true` to `dumpValue` in order to have the value dumped as JSON:
 ```javascript
-import { ref, isRef, isReactive } from 'reactivator'
+import { reactive, watch, unwatch, dumpValue } from 'reactivator'
 
 let state = reactive({field1: 42, field2: 'hello'})
 
