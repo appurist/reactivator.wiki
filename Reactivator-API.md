@@ -21,6 +21,9 @@ This library package includes a small number of methods that provide reactivity 
 
 [`isComputed(thing)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-isComputed()) - returns true if the parameter was previously returned from a call to `computed()` above.
 
+[`isDirty(since)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-isDirty()) - returns the number of changes to the data item `since` the specified revision number, or if `since` is not provided, it returns the _total_ number of changes. This total can then be used in subsequent calls to `isDirty` in order to determine if changes have been made `since`, or if at all (treating the result as a boolean).
+
+
 ### Utility Methods
 
 [`dumpValue(thing, objToJSON)`](https://github.com/appurist/reactivator/wiki/Reactivator-API:-dumpValue())- a convenience function that accepts a variable of any kind and returns a _simple_ text string representation for reporting. If the optional `objToJSON` parameter is provided and is truthy, an objects encountered will be returned as a JSON string rather than "[object Object]".
