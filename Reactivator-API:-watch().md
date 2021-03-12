@@ -100,13 +100,13 @@ state.field1 = 101;
 ```
 ### Resulting output:
 ```bash
-watch: test3.field1 changed from 99 to 100
-watch: test3.field3 assigned value 'completely new'
-watch: test3.field2 changed from 'hello' to 'Goodbye'
-watch: test3.emptyArray assigned a new array [ ]
-watch: test3.newArray assigned a new array ['one','two']
-watch: test3.newArray.2 assigned value 'three'
-watch: test3.newArray.length changed from 3 to 3
-watch: test3.sub1 assigned a new object: {"sub1a":"value1a","sub1b":"value1b"}
-watch: test3.sub1.sub1b changed from 'value1b' to 'new1b'
+watch: state.field1 changed from 99 to 100
+watch: state.field3 assigned value 'completely new'
+watch: state.field2 changed from 'hello' to 'Goodbye'
+watch: state.emptyArray assigned a new array [ ]
+watch: state.newArray assigned a new array ['one','two']
+watch: state.newArray.2 assigned value 'three'
+watch: state.newArray.length changed from 3 to 3
+watch: state.sub1 assigned a new object: {"sub1a":"value1a","sub1b":"value1b"}
+watch: state.sub1.sub1b changed from 'value1b' to 'new1b'
 ```
